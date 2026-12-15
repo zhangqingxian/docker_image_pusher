@@ -112,7 +112,8 @@
 #docker.io/bitnamilegacy/kubectl:1.25.9-debian-11-r8
 #--platform=linux/amd64 httpd:2.4.46
 #--platform=linux/amd64 tomcat:8.0.53
-ginyokawork/nfs-ganesha-gluster:1
+#ginyokawork/nfs-ganesha-gluster:1
+docker.1ms.run/library/eclipse-temurin:8-jdk
 ###############################################
 ##支持指定架构
 #--platform=linux/amd64 linux/arm64 xiaoyaliu/alist
